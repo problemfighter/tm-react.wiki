@@ -1,0 +1,1 @@
+1. npm install github-wiki-sidebar -g  https://www.npmjs.com/package/github-wiki-sidebar
