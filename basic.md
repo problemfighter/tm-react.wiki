@@ -1,0 +1,19 @@
+## Project Structure
+
+1. root/source directory
+   1. **src**: Application Sourcce Directory
+      1. **app**: This is the place where you put your own application codes
+         1. **config**: All Configurations of the Application, which allow to overwrite the application default configuation
+            1. **app-config.tsx**: All types of settings such as 404 page, API common url etc
+            2. **url-mapping.tsc**: Here you can specify you All Layouts and Pages
+         2. **view**: This is Customizable directory you can spdcify by your own, here we holding all view components and anlyouts.
+            1. **layouts**: Many view can belong a Layout, so here we can specify our all layouts.
+      2. **artifacts**: The will actually come from framework so if we not developer of this framework then we can skip it, for artifacts will cover in seperate documentation.
+      3. **index**: You may skip it, here specified the Page Manager component.
+   2. **public**: public directory, it conventionaly directory for react application.
+   3. **sample**: Added Samples for faster coding and understand the application usibility.
+
+
+## Layout
+## Page
+## URL Mapping
