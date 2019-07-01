@@ -40,6 +40,11 @@ export default class MyLayout extends TRReactComponent<any, any> {
 }
 ```
 
+**Here**
+Layout is a holder of All view which is belong to a Layout, there can be multiple Layout with many pages. You may specify all types of common desing in Layout, such as **Header**, **Footer**, **Navigation** etc 
+1. **Component**: Here in middle You are seeing a Component Tag which is basically responsible for rendaring Page, you may change the placement of this Tag.
+2. **Route**: This is the rount of the page.
+
 
 ## Page
 ## URL Mapping
