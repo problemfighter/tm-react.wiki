@@ -5,7 +5,6 @@ Here whole documentation is written according to basic sample. so for follow thi
 
 ## Project Structure
 1. root/source directory
-
    1. **src**: Application Sourcce Directory
       1. **app**: This is the place where you put your own application codes
          1. **config**: All Configurations of the Application, which allow to overwrite the application default configuation
