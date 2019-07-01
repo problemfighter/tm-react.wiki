@@ -58,7 +58,7 @@ import TRComponentState from '../../artifacts/component/tr-component-state';
 
 
 
-export default class Dashboard extends TRComponent<any, TRComponentState> {
+export default class MyView extends TRComponent<any, TRComponentState> {
      renderUI() {
         return (
             <React.Fragment>
@@ -68,5 +68,11 @@ export default class Dashboard extends TRComponent<any, TRComponentState> {
     }
 }
 ```
+
+**Here**
+Page basically Representation of Specific Implementation which, will show inside of a **Layout** Will cleare the concept when we disscuss about the **URL Mapping** in our next section
+
+1. **renderUI()**: For render any of view conten we have to use **renderUI** because here we implemented lots of work so please don't forgot use **renderUI**, And don't use only render function of react component.
+2. **TRComponent<any, TRComponentState>**: 
 
 ## URL Mapping
