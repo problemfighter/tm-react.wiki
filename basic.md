@@ -1,6 +1,8 @@
 ## Overview
 Here whole documentation is written according to basic sample. so for follow this application recommanded to use the basic sample.
 
+<br/><br/>
+
 ## Project Structure
 1. root/source directory
 
@@ -16,6 +18,8 @@ Here whole documentation is written according to basic sample. so for follow thi
    2. **public**: public directory, it conventionaly directory for react application.
    3. **sample**: Added Samples for faster coding and understand the application usibility.
 
+
+<br/><br/>
 
 ## Layout
 
@@ -49,6 +53,8 @@ Layout is a holder of All view which is belong to a Layout, there can be multipl
 3. **TRReactComponent<any, any>** : Here you are seeing the Layout extending **TRReactComponent** For every Layout Please follow this convention, it will help you in future, Please don't by pass this extend. Here you are seeing 2 [Generics](https://www.typescriptlang.org/docs/handbook/generics.html) (any, any) in extends, You may Specify first the **props**, second will be **state**, for now **any,any** is fine, will disscuss later chapter.
 
 
+<br/><br/>
+
 ## Page
 **Example Codes**
 ```ts
@@ -76,6 +82,8 @@ Page basically Representation of Specific Implementation which, will show inside
 1. **renderUI()**: For render any of view conten we have to use **renderUI** because here we implemented lots of work so please don't forgot use **renderUI**, And don't use only render function of react component.
 2. **TRComponent<any, TRComponentState>**: In **tr-react** Page section extends **TRComponent**. The **TRComponent** class encapsulated lots of build in feature, such as API calling, message handaling, Loading or session expire handaling etc, Please don't by pass this **TRComponent** extend, it will help you lots for faster coading. Here you are seeing 2 [Generics](https://www.typescriptlang.org/docs/handbook/generics.html) (any, TRComponentState) in extends, You may Specify first the **props**, second will be **state**, for now **any,TRComponentState** is fine, will disscuss later chapter.
 
+
+<br/><br/>
 
 ## URL Mapping
 **Example Codes**
