@@ -46,8 +46,27 @@ Layout is a holder of All view which is belong to a Layout, there can be multipl
 
 1. **Component**: Here in middle You are seeing a Component Tag which is basically responsible for rendaring Page, you may change the placement of this Tag.
 2. **Route**: This is the rount of the page.
-3. **TRReactComponent<any, any>** : Here you are seeing the Layout extending **TRReactComponent** For every Layout Please follow this convention, it will help you in future, Please don't by pass this extend. In this 2 [Generics]([https://linkurl](https://www.typescriptlang.org/docs/handbook/generics.html) You may Specify first the **props**, second will be **state**, for now **any,any** is fine, will disscuss later chapter.
+3. **TRReactComponent<any, any>** : Here you are seeing the Layout extending **TRReactComponent** For every Layout Please follow this convention, it will help you in future, Please don't by pass this extend. In this 2 [Generics](https://www.typescriptlang.org/docs/handbook/generics.html) You may Specify first the **props**, second will be **state**, for now **any,any** is fine, will disscuss later chapter.
 
 
 ## Page
+**Example Codes**
+```ts
+import React from 'react';
+import TRComponent from '../../artifacts/component/tr-component';
+import TRComponentState from '../../artifacts/component/tr-component-state';
+
+
+
+export default class Dashboard extends TRComponent<any, TRComponentState> {
+     renderUI() {
+        return (
+            <React.Fragment>
+                <h1>Bismillah to My View</h1>
+            </React.Fragment>
+        );
+    }
+}
+```
+
 ## URL Mapping
