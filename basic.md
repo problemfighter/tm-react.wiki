@@ -46,7 +46,7 @@ Layout is a holder of All view which is belong to a Layout, there can be multipl
 
 1. **Component**: Here in middle You are seeing a Component Tag which is basically responsible for rendaring Page, you may change the placement of this Tag.
 2. **Route**: This is the rount of the page.
-3. **TRReactComponent<any, any>** : Here you are seeing the Layout extending **TRReactComponent** For every Layout Please follow this convention, it will help you in future, Please don't by pass this extend. In this 2 [Generics](https://www.typescriptlang.org/docs/handbook/generics.html) You may Specify first the **props**, second will be **state**, for now **any,any** is fine, will disscuss later chapter.
+3. **TRReactComponent<any, any>** : Here you are seeing the Layout extending **TRReactComponent** For every Layout Please follow this convention, it will help you in future, Please don't by pass this extend. Here you are seeing 2 [Generics](https://www.typescriptlang.org/docs/handbook/generics.html) (any, any) in extends, You may Specify first the **props**, second will be **state**, for now **any,any** is fine, will disscuss later chapter.
 
 
 ## Page
@@ -70,9 +70,43 @@ export default class MyView extends TRComponent<any, TRComponentState> {
 ```
 
 **Here**
+
 Page basically Representation of Specific Implementation which, will show inside of a **Layout** Will cleare the concept when we disscuss about the **URL Mapping** in our next section
 
 1. **renderUI()**: For render any of view conten we have to use **renderUI** because here we implemented lots of work so please don't forgot use **renderUI**, And don't use only render function of react component.
-2. **TRComponent<any, TRComponentState>**: 
+2. **TRComponent<any, TRComponentState>**: In **tr-react** Page section extends **TRComponent**. The **TRComponent** class encapsulated lots of build in feature, such as API calling, message handaling, Loading or session expire handaling etc, Please don't by pass this **TRComponent** extend, it will help you lots for faster coading. Here you are seeing 2 [Generics](https://www.typescriptlang.org/docs/handbook/generics.html) (any, TRComponentState) in extends, You may Specify first the **props**, second will be **state**, for now **any,TRComponentState** is fine, will disscuss later chapter.
+
 
 ## URL Mapping
+**Example Codes**
+```ts
+import TRURLMapping from "../../artifacts/config/tr-url-mapping";
+import React from 'react';
+import TRLayoutInfoData from "../../artifacts/data/view/tr-layout-info-data";
+
+
+const MyLayout = React.lazy(() => import('../view/layouts/my-layout'));
+const MyView = React.lazy(() => import('../view/my-view'));
+
+export default class URLMapping extends TRURLMapping {
+
+    public getLayoutsAndPages(): Array<TRLayoutInfoData> {
+        let pageWithLayout: Array<TRLayoutInfoData> = [];
+
+        let publicLayoutInfo: TRLayoutInfoData = new TRLayoutInfoData();
+        publicLayoutInfo.layout = MyLayout
+        publicLayoutInfo.addPageInstance("/", MyView);
+        pageWithLayout.push(publicLayoutInfo);
+
+        return pageWithLayout
+    }
+
+}
+```
+
+**Here**
+
+1. **React.lazy** : For split code we are using [React.lazy](https://reactjs.org/docs/code-splitting.html) it will help us to Split our code base which will good aproch for mid or large application, **the is recommanded.**
+2. **TRLayoutInfoData**: Here you have to specify Layout and Pages
+   1. **layout**  : Layout Component
+   2. **addPageInstance("URL", PageComponent)**: Add the page url like "/", "/dashboard" etc, and PageComponent like MyView, Dashboard etc.
