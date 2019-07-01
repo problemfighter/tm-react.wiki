@@ -46,6 +46,7 @@ Layout is a holder of All view which is belong to a Layout, there can be multipl
 
 1. **Component**: Here in middle You are seeing a Component Tag which is basically responsible for rendaring Page, you may change the placement of this Tag.
 2. **Route**: This is the rount of the page.
+3. **TRReactComponent<any, any>** : 
 
 
 ## Page
