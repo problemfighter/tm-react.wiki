@@ -1,4 +1,5 @@
-## 
+## Overview
+Here whole documentation is written according to basic sample. so for follow this application recommanded to use the basic sample.
 
 ## Project Structure
 1. root/source directory
@@ -17,6 +18,28 @@
 
 
 ## Layout
+
+**Example Codes**
+```ts
+import React from 'react';
+import TRReactComponent from '../../../artifacts/framework/tr-react-component';
+
+export default class MyLayout extends TRReactComponent<any, any> {
+
+    render() {
+        const Component = this.props.component;
+        const route = this.props.route;
+        return (
+            <React.Fragment>
+            <p>My layout</p>
+            <Component route={route} />
+        </React.Fragment>
+        );
+    }
+
+}
+```
+
 
 ## Page
 ## URL Mapping
