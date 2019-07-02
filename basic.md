@@ -1,5 +1,5 @@
 ## Overview
-Here whole documentation is written according to basic sample **(project root >> sample >> basic)**. So, for follow this documentation recommanded to use the **basic sample**.
+Here whole documentation is written according to basic sample **(project root >> sample >> basic)**. So, for follow this documentation recommended to use the **basic sample**.
 
 <br/><br/>
 
